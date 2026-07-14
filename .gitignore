@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.vite/
+.next/
+.vercel/
+coverage/
+.env
+.env.local
+.env.*.local
+*.log
+*.tsbuildinfo
+.DS_Store
+old website/
